@@ -9,8 +9,8 @@ Original research: https://www.deepinstinct.com/blog/nofilter-abusing-windows-fi
 
 ## BOFs
 
-- **nofilter** — acquires a SYSTEM token via the Windows Filtering Platform
-- **nfexec** — executes commands in the SYSTEM context obtained by nofilter
+- **nofilter** - acquires a SYSTEM token via the Windows Filtering Platform
+- **nfexec** - executes commands in the SYSTEM context obtained by nofilter
 
 ## Build
 
