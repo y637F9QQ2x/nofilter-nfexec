@@ -32,4 +32,5 @@ g_sc_ssn _g3
 g_sc_pad _g4
 g_bp0 _g5
 g_bp1 _g6
+g_init _g7
 memcpy __imp_MSVCRT$memcpy
