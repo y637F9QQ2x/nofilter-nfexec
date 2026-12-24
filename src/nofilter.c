@@ -30,8 +30,8 @@
  *
  * Technique: deepinstinct/NoFilter Attack #1 (DEF CON 31)
  *   1. Duplicate WfpAle device handle from BFE service
- *   2. IOCTL 0x128000 -- kernel-mode token insertion into WFP hash table
- *   3. IOCTL 0x124008 -- retrieve SYSTEM token from hash table
+ *   2. IOCTL 0x128000: kernel-mode token insertion into WFP hash table
+ *   3. IOCTL 0x124008: retrieve SYSTEM token from hash table
  *   4. Impersonate the SYSTEM token on current thread
  *
  * OPSEC features:
