@@ -1,4 +1,4 @@
-# nfexec.py — NFEXEC Havoc C2 handler
+# nfexec.py -- NFEXEC Havoc C2 handler
 #
 # Execute commands in current thread's security context.
 # Use after 'nofilter' for SYSTEM.
@@ -21,7 +21,7 @@ import os
 from havoc import Demon, RegisterCommand
 
 # ================================================================
-# Configuration — edit BOF_DIR to your installation path
+# Configuration -- edit BOF_DIR to your installation path
 # ================================================================
 
 BOF_DIR = "/usr/share/havoc/data/extensions/NOFILTER-NFEXEC/bin"
@@ -223,7 +223,7 @@ def _nfexec_cb(demonID, *params):
 
 
 # ================================================================
-# Register command — 7 args, 5th is int (Havoc convention)
+# Register command -- 7 args, 5th is int (Havoc convention)
 # ================================================================
 
 RegisterCommand(

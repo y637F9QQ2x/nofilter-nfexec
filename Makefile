@@ -1,4 +1,4 @@
-# NOFILTER-NFEXEC — Unified Makefile
+# NOFILTER-NFEXEC -- Unified Makefile
 #
 # Prerequisites (Debian / Ubuntu):
 #   apt install gcc-mingw-w64-x86-64

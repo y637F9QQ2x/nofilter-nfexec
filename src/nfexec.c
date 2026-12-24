@@ -979,7 +979,7 @@ void go(char *args, int alen)
     if (!data || dL <= 1) { BeaconPrintf(CALLBACK_ERROR, "[!] E00"); ZERO_G_INIT(); return; }
     int dataLen = dL - 1;
 
-    /* Mode 2: Echo — send text via BeaconOutput (preserves newlines).
+    /* Mode 2: Echo -- send text via BeaconOutput (preserves newlines).
      * Used by Python handler for usage/help display. */
     if (mode == 2) {
         BeaconOutput(CALLBACK_OUTPUT, data, dataLen);

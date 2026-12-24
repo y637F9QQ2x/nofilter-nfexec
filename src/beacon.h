@@ -1,12 +1,12 @@
 /*
- * beacon.h — Havoc C2 Beacon API compatibility header
+ * beacon.h -- Havoc C2 Beacon API compatibility header
  *
  * Provides Cobalt Strike-compatible API declarations used by
  * Havoc's CoffeeLdr (BOF loader).
  *
  * CRITICAL: All Beacon API functions MUST use DECLSPEC_IMPORT
  * so the compiler generates __imp_BeaconXxx symbols in COFF.
- * CoffeeLdr resolves symbols by __imp_ prefix — plain declarations
+ * CoffeeLdr resolves symbols by __imp_ prefix -- plain declarations
  * produce bare symbols (e.g. BeaconOutput instead of __imp_BeaconOutput)
  * which CoffeeLdr cannot find → "Symbol not found" error.
  */
@@ -48,6 +48,6 @@ DECLSPEC_IMPORT BOOL    BeaconIsAdmin(void);
 DECLSPEC_IMPORT void    BeaconUseToken(HANDLE token);
 DECLSPEC_IMPORT void    BeaconRevertToken(void);
 
-/* NOTE: BeaconFormat* APIs are broken in Havoc — do NOT use */
+/* NOTE: BeaconFormat* APIs are broken in Havoc -- do NOT use */
 
 #endif /* BEACON_H */
